@@ -1,11 +1,15 @@
-### Hi there 👋  
-  
-I work in:  
-- C and C++ for software development and engineering (incl. OpenFOAM).
-- Python for scripting, automation and ML using PyTorch, HuggingFace.
-- Lamp stack for web development: Linux, Apache, MySQL, PHP.
+# Hi, I'm Tomas
 
+Engineer turned strategist turned builder.
+I started with robots that float. Now I build software that works.
 
+- **Day job:** Strategy/Ops at Revolut / Ex-PMI 
+- **Background:** mechanical engineering (MEng, UCL), including underwater robotics
+- **Building:** AI tools that take the boring work out of how companies operate
+- **Tinkering with:** agents, automations, and Claude
+- **Based in between:** Spain / Switzerland / London
+
+Say hi if you're building something interesting.
 <!--
 **t-whiteley/t-whiteley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
